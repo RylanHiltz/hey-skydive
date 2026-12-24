@@ -1,0 +1,42 @@
+Samantha-145	clean	voice	voice	1022	Hey Skydive
+Samantha-205	fast	voice	voice	946	Hey Skydive
+Samantha-145	soft	voice	voice	808	Hey Skydive
+Samantha-205	hiss	voice	ignore	-1	Play skyline
+Samantha-145	fan	voice	voice	4820	Hey Skydive
+Daniel-145	clean	voice	voice	983	Hey Skydive
+Daniel-205	fast	voice	voice	1166	Hey Skydive
+Daniel-145	soft	voice	voice	765	Hey Skydive
+Daniel-205	hiss	voice	ignore	-1	Taste my eyes
+Daniel-145	fan	voice	voice	4775	Hey Skydive
+Karen-145	clean	voice	voice	982	Hey Skydive
+Karen-205	fast	voice	ignore	-1	Play Skydive
+Karen-145	soft	voice	voice	805	Hey Skydive
+Karen-205	hiss	voice	ignore	-1	Play side eye
+Karen-145	fan	voice	voice	4561	Hey Skydive
+Moira-145	clean	voice	voice	817	Hey Skydive
+Moira-205	fast	voice	voice	779	Hey Skydive
+Moira-145	soft	voice	voice	860	Hey Skydive
+Moira-205	hiss	voice	voice	780	Hey Skydive
+Moira-145	fan	voice	voice	3850	Hey Skydive
+Tessa-145	clean	voice	voice	1172	Hey Skydive
+Tessa-205	fast	voice	voice	895	Hey Skydive
+Tessa-145	soft	voice	voice	1045	Hey Skydive
+Tessa-205	hiss	voice	ignore	-1	Hey skyline
+Tessa-145	fan	voice	voice	4416	Hey Skydive
+Rishi-145	clean	voice	voice	1027	Hey Skydive
+Rishi-205	fast	voice	voice	950	Hey Skydive
+Rishi-145	soft	voice	voice	1069	Hey Skydive
+Rishi-205	hiss	voice	ignore	-1	Please sky
+Rishi-145	fan	voice	ignore	-1	Play sky dial
+control-1	clean	ignore	ignore	-1	Hey skydiver
+control-2	clean	ignore	ignore	-1	Play Skydive
+control-3	clean	ignore	ignore	-1	Hey sky Drive
+control-4	clean	ignore	ignore	-1	They Skydive
+control-5	clean	ignore	ignore	-1	Hey sky
+control-6	clean	ignore	ignore	-1	Hey skydiving
+control-7	clean	ignore	ignore	-1	OK Skydive
+control-8	clean	ignore	ignore	-1	Skydive
+control-9	clean	ignore	ignore	-1	Hey skydiver
+control-10	clean	ignore	ignore	-1	Hey Skyler
+control-11	clean	ignore	ignore	-1	Let's go skydiving
+control-12	clean	ignore	ignore	-1	Can you write this prompt

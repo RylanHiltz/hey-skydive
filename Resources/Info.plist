@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleIdentifier</key><string>local.rylan.HeySkydive</string>
+<key>CFBundleExecutable</key><string>HeySkydive</string>
+<key>CFBundleDisplayName</key><string>Hey Skydive</string>
+<key>CFBundleName</key><string>Hey Skydive</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>12</string>
+<key>CFBundleShortVersionString</key><string>1.11</string>
+<key>GitHubRepository</key><string></string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Listen locally for “Hey Sky” or “Hey Skydive” and capture the request you say immediately afterwards.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Recognize the wake phrase and transcribe your request on this Mac. Cloud fallback is disabled.</string>
+</dict>
+</plist>

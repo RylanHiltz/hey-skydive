@@ -1,0 +1,46 @@
+shortcut-Samantha-1	clean	Skydive mute	Skydive mute	1092	Skydive mute
+shortcut-Samantha-1	soft	Skydive mute	Skydive mute	1094	Skydive mute
+shortcut-Samantha-1	hiss	Skydive mute	Skydive mute	1090	Skydive mute
+shortcut-Samantha-1	conversation	Skydive mute	ignore	-1	Can you write this prompt sky I've muted
+shortcut-Samantha-2	clean	Skydive resume	Skydive resume	1155	Skydive resume
+shortcut-Samantha-2	conversation	Skydive resume	ignore	-1	Can you write this prompt Skydive resume
+shortcut-Samantha-3	clean	Skydive show controls	Skydive show controls	1071	Skydive show controls
+shortcut-Samantha-3	conversation	Skydive show controls	ignore	-1	Can you write this prompt Skydive show controls
+shortcut-Samantha-4	clean	Skydive stop listening	Skydive stop listening	1168	Skydive stop listening
+shortcut-Samantha-5	clean	End a call	End a call	1161	End a call
+shortcut-Samantha-6	clean	End a call	End a call	1194	End the call
+shortcut-Samantha-7	clean	Skydive confirm	Skydive confirm	1153	Skydive confirm
+shortcut-Samantha-8	clean	Skydive end call	Skydive end call	1176	Skydive end call
+shortcut-Daniel-1	clean	Skydive mute	Skydive mute	1210	Skydive mute
+shortcut-Daniel-1	soft	Skydive mute	Skydive mute	994	Skydive mute
+shortcut-Daniel-1	hiss	Skydive mute	Skydive mute	996	Skydive mute
+shortcut-Daniel-1	conversation	Skydive mute	ignore	-1	Can you write this prompt Skydive mute
+shortcut-Daniel-2	clean	Skydive resume	Skydive resume	1145	Skydive resume
+shortcut-Daniel-2	conversation	Skydive resume	ignore	-1	Can you write this prompt
+shortcut-Daniel-3	clean	Skydive show controls	Skydive show controls	1205	Skydive show controls
+shortcut-Daniel-4	clean	Skydive stop listening	Skydive stop listening	1044	Skydive stop listening
+shortcut-Daniel-5	clean	End a call	End a call	1182	End the call
+shortcut-Daniel-6	clean	End a call	End a call	1185	End the call
+shortcut-Daniel-7	clean	Skydive confirm	Skydive confirm	1171	Skydive confirm
+shortcut-Daniel-8	clean	Skydive end call	Skydive end call	1193	Skydive end call
+shortcut-Karen-1	clean	Skydive mute	Skydive mute	1134	Skydive mute
+shortcut-Karen-1	soft	Skydive mute	Skydive mute	1132	Skydive mute
+shortcut-Karen-1	hiss	Skydive mute	Skydive mute	1001	Skydive mute
+shortcut-Karen-1	conversation	Skydive mute	ignore	-1	Can you write this prompt Skydive mute
+shortcut-Karen-2	clean	Skydive resume	Skydive resume	1191	Skydive resume
+shortcut-Karen-2	conversation	Skydive resume	ignore	-1	Can you write this prompt Skydive resume
+shortcut-Karen-3	clean	Skydive show controls	Skydive show controls	1116	Skydive show controls
+shortcut-Karen-4	clean	Skydive stop listening	Skydive stop listening	1176	Skydive stop listening
+shortcut-Karen-5	clean	End a call	End a call	1159	End the call
+shortcut-Karen-6	clean	End a call	End a call	1187	End the call
+shortcut-Karen-7	clean	Skydive confirm	Skydive confirm	1241	Skydive confirm
+shortcut-Karen-8	clean	Skydive end call	Skydive end call	1175	Skydive end call
+distractor-1	clean	ignore	ignore	-1	Skydive mute the video
+distractor-2	clean	ignore	ignore	-1	Skydive music
+distractor-3	clean	ignore	ignore	-1	Do not sky I've muted
+distractor-4	clean	ignore	ignore	-1	Please say Skydive mute
+distractor-5	clean	ignore	ignore	-1	Skydive call
+distractor-6	clean	ignore	ignore	-1	Tell me how to end a call
+distractor-7	clean	ignore	ignore	-1	Skydive resume writing
+distractor-8	clean	ignore	ignore	-1	Skydive confirmed
+distractor-9	clean	ignore	ignore	-1	Skydive stop listening to me

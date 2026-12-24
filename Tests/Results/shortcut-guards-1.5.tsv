@@ -1,0 +1,7 @@
+shortcut-Samantha-1	negated	ignore	ignore	-1	Do not Skydive mute
+shortcut-Samantha-2	quoted	ignore	ignore	-1	Please say Skydive resume
+shortcut-Samantha-1	shortPause	ignore	ignore	-1	Can you write this prompt Skydive mute
+shortcut-Samantha-7	conversation	ignore	ignore	-1	Skydive confirm
+shortcut-Samantha-8	conversation	ignore	ignore	-1	Skydive end call
+distractor-1	conversation	ignore	ignore	-1	Skydive mute the video
+shortcut-Samantha-4	conversation	Skydive stop listening	Skydive stop listening	1142	Skydive stop listening

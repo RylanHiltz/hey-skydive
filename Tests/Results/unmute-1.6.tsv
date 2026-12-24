@@ -1,0 +1,19 @@
+unmute-Samantha	clean	Skydive unmute	Skydive unmute	1177	Skydive unmute
+unmute-Samantha	conversation	Skydive unmute	Skydive unmute	1125	Skydive unmute
+on-mute-Samantha	clean	ignore	ignore	-1	Skydive on mute
+shortcut-Samantha-1	clean	Skydive mute	Skydive mute	1100	Skydive mute
+shortcut-Samantha-2	clean	Skydive resume	Skydive resume	1148	Skydive resume
+unmute-Daniel	clean	Skydive unmute	Skydive unmute	1196	Skydive unmute
+unmute-Daniel	conversation	Skydive unmute	Skydive unmute	1159	Skydive unmute
+on-mute-Daniel	clean	ignore	ignore	-1	Skydive on mute
+shortcut-Daniel-1	clean	Skydive mute	Skydive mute	1168	Skydive mute
+shortcut-Daniel-2	clean	Skydive resume	Skydive resume	1165	Skydive resume
+unmute-Karen	clean	Skydive unmute	Skydive unmute	1131	Skydive unmute
+unmute-Karen	conversation	Skydive unmute	Skydive unmute	1144	Skydive unmute
+on-mute-Karen	clean	ignore	ignore	-1	Skydive on mute
+shortcut-Karen-1	clean	Skydive mute	Skydive mute	1138	Skydive mute
+shortcut-Karen-2	clean	Skydive resume	Skydive resume	1193	Skydive resume
+unmute-other-1	clean	ignore	ignore	-1	Do not Skydive unmute
+unmute-other-2	clean	ignore	ignore	-1	Skydive unmute the video
+unmute-other-3	clean	ignore	ignore	-1	Say Skydive unmute
+unmute-other-4	clean	ignore	ignore	-1	Unmute
