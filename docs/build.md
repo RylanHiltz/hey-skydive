@@ -24,11 +24,11 @@ cd Windows
 build.cmd
 ```
 
-The script compiles and runs the isolated checks, then produces **Windows\\bin\\HeySkydive.exe**. It uses the .NET Framework compiler and locally installed assemblies. If the compiler or references are missing, install the .NET Framework 4.8 developer tools before trying again. See [Windows requirements and test coverage](../Windows/README.md#build-and-verify).
+The script compiles and runs the isolated checks, then produces `Windows\bin\HeySkydive.exe`. It uses the .NET Framework compiler and locally installed assemblies. If the compiler or references are missing, install the .NET Framework 4.8 developer tools before trying again. See [Windows requirements and test coverage](../Windows/README.md#build-and-verify).
 
 ## Release files
 
-The README uses [GitHub’s latest release links](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases). Keep the following names on each stable release, even when just one platform changes.
+The README currently links to a source ZIP. For future [GitHub release downloads](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases), keep these filenames stable across releases.
 
 | File | Contents |
 | --- | --- |
